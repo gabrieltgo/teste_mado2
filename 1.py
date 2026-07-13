@@ -1,0 +1,2 @@
+nome = "g"
+print(nome)
